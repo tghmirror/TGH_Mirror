@@ -109,13 +109,13 @@ if DATABASE_URL:
 UPSTREAM_REPO = (
     config_file.get("UPSTREAM_REPO", "")
     or os.getenv("UPSTREAM_REPO", "")
-    or "https://github.com/Huntingbots2/TGH_Mirror"
+    or "https://github.com/tghmirror/TGH_Mirror"
 )
 
 UPSTREAM_BRANCH = (
     config_file.get("UPSTREAM_BRANCH", "")
     or os.getenv("UPSTREAM_BRANCH", "")
-    or "HuntingBots"
+    or "tghmirror"
 )
 
 if UPSTREAM_REPO:
