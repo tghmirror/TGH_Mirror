@@ -1,4 +1,4 @@
-FROM huntingbots2/huntingbots-tghbot:latest
+FROM huntingbots1/huntingbots-tghbot:latest
 
 WORKDIR /usr/src/app
 RUN chmod 777 /usr/src/app
